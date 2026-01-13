@@ -1,5 +1,5 @@
 {
-  "name": "claude-skills",
+  "name": "claude-skills-cli",
   "version": "1.0.0",
   "description": "CLI for managing Claude Code skills on-demand without consuming initial context",
   "type": "module",

@@ -1,4 +1,4 @@
-# claude-skills
+# claude-skills-cli
 
 A lightweight CLI for accessing Claude Code skills on-demand, without consuming context window at startup.
 
@@ -72,8 +72,8 @@ The CLI reads skills from paths you configure. It doesn't include any skills its
 
 ```bash
 # Clone the repository
-git clone https://github.com/DavidAGRG/claude-skills.git
-cd claude-skills
+git clone https://github.com/DavidAGRG/claude-skills-cli.git
+cd claude-skills-cli
 
 # Install dependencies
 npm install
